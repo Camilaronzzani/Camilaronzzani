@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title">
+  <title id="title">Camila Ronzzani · Desenvolvedora full stack</title>
+  <rect width="1080" height="248" rx="16" fill="#142923"/>
+  <g fill="none" stroke="#9bcbb0" stroke-width="2" transform="translate(925 125) rotate(-32)">
+    <ellipse cx="0" cy="0" rx="60" ry="144"/>
+    <ellipse cx="5" cy="0" rx="61.8" ry="144"/>
+    <ellipse cx="10" cy="0" rx="63.6" ry="144"/>
+    <ellipse cx="15" cy="0" rx="65.4" ry="144"/>
+    <ellipse cx="20" cy="0" rx="67.2" ry="144"/>
+    <ellipse cx="25" cy="0" rx="69" ry="144"/>
+    <ellipse cx="30" cy="0" rx="70.8" ry="144"/>
+    <ellipse cx="35" cy="0" rx="72.6" ry="144"/>
+    <ellipse cx="40" cy="0" rx="74.4" ry="144"/>
+    <ellipse cx="45" cy="0" rx="76.2" ry="144"/>
+    <ellipse cx="50" cy="0" rx="78" ry="144"/>
+    <ellipse cx="55" cy="0" rx="79.8" ry="144"/>
+    <ellipse cx="60" cy="0" rx="81.6" ry="144"/>
+    <ellipse cx="65" cy="0" rx="83.4" ry="144"/>
+    <ellipse cx="70" cy="0" rx="85.2" ry="144"/>
+    <ellipse cx="75" cy="0" rx="87" ry="144"/>
+    <ellipse cx="80" cy="0" rx="88.8" ry="144"/>
+  </g>
+  <rect x="48" y="54" width="38" height="5" fill="#e7ad86"/>
+  <text x="44" y="137" font-family="Georgia,serif" font-size="78" fill="#faf6eb">Camila Ronzzani</text>
+  <text x="49" y="190" font-family="Arial,sans-serif" font-size="32" fill="#c3dacf">Desenvolvedora full stack</text>
+</svg>
