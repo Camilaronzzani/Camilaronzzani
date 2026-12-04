@@ -4,7 +4,7 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 
 [Portfólio](https://camilaronzzani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/camila-luiza-ronzzani-da-silva-18b919189/) · [E-mail](mailto:camilasiva2863@gmail.com)
 
-[O que eu construo](#o-que-eu-construo) · [Estatísticas](#estatísticas) · [Cobrinha](#cobrinha) · [Xadrez](#xadrez) · [Quatro em linha](#quatro-em-linha) · [Mural](#mural-de-visitas)
+[O que eu construo](#o-que-eu-construo) · [Estatísticas](#estatísticas) · [Cobrinha](#cobrinha) · [Mural](#mural-de-visitas)
 
 ### Trilha do perfil
 
@@ -26,11 +26,9 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 
 ### Estatísticas
 
-![Estatísticas de commits, estrelas, pull requests e issues](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Camilaronzzani&theme=rose_pine_dawn)
-![Linguagens mais usadas por número de repositórios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Camilaronzzani&theme=rose_pine_dawn)
+[![Estatísticas do GitHub de Camila](https://github-readme-stats.vercel.app/api?show_icons=true&username=Camilaronzzani&locale=pt-br&bg_color=f4eef8&title_color=77598f&text_color=4f425a&icon_color=9778af&border_color=dacde5)](https://github.com/anuraghazra/github-readme-stats)
 
-![Histórico de contribuições no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Camilaronzzani&theme=rose_pine_dawn)
-
+[![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?layout=compact&username=Camilaronzzani&locale=pt-br&bg_color=f4eef8&title_color=77598f&text_color=4f425a&icon_color=9778af&border_color=dacde5)](https://github.com/anuraghazra/github-readme-stats)
 
 ![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FCamilaronzzani&query=%24.public_repos&label=repos%20p%C3%BAblicos&color=dacde9&labelColor=554b64&style=flat-square)
 ![Seguidores no GitHub](https://img.shields.io/github/followers/Camilaronzzani?label=seguidores&color=e7dced&labelColor=554b64&style=flat-square)
@@ -41,46 +39,6 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 ### Cobrinha
 
 ![Minha cobrinha percorrendo o calendário de contribuições](./snake/github-snake.svg)
-
-### Xadrez
-
-![Tabuleiro de xadrez lilás com as peças na posição inicial](./assets/xadrez.svg)
-
-Seu primeiro lance muda a partida. Escolha uma abertura para explorar no tabuleiro do Lichess ou comece uma partida contra o computador.
-
-| Primeiro lance | Ideia |
-| --- | --- |
-| [♙ e4 · Peão do rei](https://lichess.org/analysis/standard/e4) | Ocupa o centro e abre caminho para o bispo de f1. |
-| [♙ d4 · Peão da dama](https://lichess.org/analysis/standard/d4) | Disputa o centro com um peão já protegido pela dama. |
-| [♘ Cf3 · Abertura Réti](https://lichess.org/analysis/standard/Nf3) | Desenvolve o cavalo e deixa a escolha dos peões para depois. |
-
-[Jogar contra o computador](https://lichess.org/#ai) · [Resolver um mate em um](https://lichess.org/training/mateIn1)
-
-### Quatro em linha
-
-Você joga com as peças lilás. Escolha uma coluna de **A** a **G**: sua peça cai até o primeiro espaço livre. Onde você jogaria para fechar quatro em linha agora?
-
-<img src="./assets/quatro-em-linha.svg" width="340" alt="Tabuleiro com sete colunas. De baixo para cima, A está vazia, B tem lilás, C tem creme e lilás, D tem creme, creme e lilás, E tem lilás, creme e creme, F tem lilás e creme, G tem creme." />
-
-<details>
-<summary>Espiar uma dica</summary>
-
-Comece pela peça lilás mais baixa da coluna B e siga a diagonal que sobe para a direita.
-
-</details>
-
-<details>
-<summary>Conferir minha jogada</summary>
-
-**Coluna E!** A peça para em cima das três que já estão ali e completa a diagonal lilás **B → C → D → E**.
-
-</details>
-
-### Jogo da Vida
-
-Esse pequeno padrão se move sozinho. A cada geração, uma célula nasce se tiver três vizinhas. Uma célula viva sobrevive com duas ou três. Segue o lilás pra ver o desenho andar na diagonal.
-
-![Um planador lilás passando por quatro gerações e avançando uma casa na diagonal](./assets/vida.svg)
 
 ### Mural de visitas
 
