@@ -8,7 +8,7 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 
 ### Trilha do perfil
 
-[![Ouvir No Surprises, do Radiohead, no Spotify](./assets/no-surprises.svg)](https://open.spotify.com/track/4fYdEFmWdmQ4PArCJQk126)
+[♫ No Surprises · Radiohead](https://open.spotify.com/track/4fYdEFmWdmQ4PArCJQk126)
 
 ### O que eu construo
 
