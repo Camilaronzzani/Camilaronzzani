@@ -24,6 +24,16 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 | Banco de dados e cache | MySQL · MariaDB · SQL Server · PostgreSQL · Redis |
 | Ambiente e deploy | Git · Linux · Docker · Nginx · AWS EC2 |
 
+### Atividade recente
+
+<!-- atividade:inicio -->
+**Últimos repositórios atualizados**
+
+- [SGCF_back](https://github.com/Camilaronzzani/SGCF_back) · 2026-11-30
+- [moodify](https://github.com/Camilaronzzani/moodify) · 2026-09-30
+- [bere](https://github.com/Camilaronzzani/bere) · 2025-05-18
+<!-- atividade:fim -->
+
 ### Estatísticas
 
 [![Estatísticas do GitHub de Camila](https://github-readme-stats.vercel.app/api?show_icons=true&username=Camilaronzzani&locale=pt-br&bg_color=f4eef8&title_color=77598f&text_color=4f425a&icon_color=9778af&border_color=dacde5)](https://github.com/anuraghazra/github-readme-stats)
@@ -45,4 +55,5 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 Passou por aqui? Conta o que você está programando ou deixa um oi. 💜
 
 [Assinar o mural](https://github.com/Camilaronzzani/Camilaronzzani/issues/new?title=%F0%9F%92%9C%20Mural%20%7C%20&body=Oi%2C%20Camila%21%20) · [Ler os recados](https://github.com/Camilaronzzani/Camilaronzzani/issues?q=is%3Aissue%20in%3Atitle%20Mural)
+
 
