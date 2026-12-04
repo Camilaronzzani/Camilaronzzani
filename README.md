@@ -4,7 +4,7 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 
 [Portfólio](https://camilaronzzani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/camila-luiza-ronzzani-da-silva-18b919189/) · [E-mail](mailto:camilasiva2863@gmail.com)
 
-[O que eu construo](#o-que-eu-construo) · [Contadores](#contadores) · [Xadrez](#xadrez) · [Quatro em linha](#quatro-em-linha) · [Mural](#mural-de-visitas)
+[O que eu construo](#o-que-eu-construo) · [Estatísticas](#estatísticas) · [Cobrinha](#cobrinha) · [Xadrez](#xadrez) · [Quatro em linha](#quatro-em-linha) · [Mural](#mural-de-visitas)
 
 ### O que eu construo
 
@@ -20,13 +20,21 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 | Banco de dados e cache | MySQL · MariaDB · SQL Server · PostgreSQL · Redis |
 | Ambiente e deploy | Git · Linux · Docker · Nginx · AWS EC2 |
 
-### Contadores
+### Estatísticas
+
+![Estatísticas de commits, estrelas, pull requests e issues](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Camilaronzzani&theme=rose_pine_dawn)
+![Linguagens mais usadas por número de repositórios](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Camilaronzzani&theme=rose_pine_dawn)
+
+![Histórico de contribuições no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Camilaronzzani&theme=rose_pine_dawn)
+
 
 ![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FCamilaronzzani&query=%24.public_repos&label=repos%20p%C3%BAblicos&color=dacde9&labelColor=554b64&style=flat-square)
 ![Seguidores no GitHub](https://img.shields.io/github/followers/Camilaronzzani?label=seguidores&color=e7dced&labelColor=554b64&style=flat-square)
 ![Visualizações do perfil](https://komarev.com/ghpvc/?username=Camilaronzzani&label=visualiza%C3%A7%C3%B5es&color=88739f&style=flat-square)
 ![Pull requests públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dis%253Apr%2520author%253ACamilaronzzani&query=%24.total_count&label=pull%20requests&color=cdbfe0&labelColor=554b64&style=flat-square)
 ![Estrelas públicas recebidas](https://img.shields.io/github/stars/Camilaronzzani?affiliations=OWNER&label=estrelas&color=e2cfe1&labelColor=554b64&style=flat-square)
+
+### Cobrinha
 
 ![Minha cobrinha percorrendo o calendário de contribuições](./snake/github-snake.svg)
 
