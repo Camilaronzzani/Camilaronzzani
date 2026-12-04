@@ -6,6 +6,10 @@ Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações en
 
 [O que eu construo](#o-que-eu-construo) · [Estatísticas](#estatísticas) · [Cobrinha](#cobrinha) · [Xadrez](#xadrez) · [Quatro em linha](#quatro-em-linha) · [Mural](#mural-de-visitas)
 
+### Trilha do perfil
+
+[![Ouvir No Surprises, do Radiohead, no Spotify](./assets/no-surprises.svg)](https://open.spotify.com/track/4fYdEFmWdmQ4PArCJQk126)
+
 ### O que eu construo
 
 - **Do pedido ao embarque.** Trabalho com cotas de venda, limites de crédito e montagem de cargas. No Laravel, traduzo essas regras em serviços e permissões. No Vue, mostro qual pendência travou o pedido e quem pode aprová-la.
