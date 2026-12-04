@@ -1,6 +1,6 @@
 ## Oi, eu sou a Camila ✧
 
-Sou desenvolvedora full stack no Paraná. Uma das partes que mais gosto é descobrir por que um número apareceu na tela: às vezes a resposta está numa regra de crédito em PHP, às vezes está num `JOIN` no SQL. Fora do código, desenho meu webtoon no Clip Studio Paint.
+Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações entre sistemas, consultas em SQL e interfaces para acompanhar pedidos, cargas e indicadores de produção.
 
 [Portfólio](https://camilaronzzani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/camila-luiza-ronzzani-da-silva-18b919189/) · [E-mail](mailto:camilasiva2863@gmail.com)
 
@@ -72,7 +72,7 @@ Esse pequeno padrão se move sozinho. A cada geração, uma célula nasce se tiv
 
 ### Mural de visitas
 
-Passou por aqui? Me indica um webtoon, conta o que está programando ou deixa um oi. 💜
+Passou por aqui? Conta o que você está programando ou deixa um oi. 💜
 
 [Assinar o mural](https://github.com/Camilaronzzani/Camilaronzzani/issues/new?title=%F0%9F%92%9C%20Mural%20%7C%20&body=Oi%2C%20Camila%21%20) · [Ler os recados](https://github.com/Camilaronzzani/Camilaronzzani/issues?q=is%3Aissue%20in%3Atitle%20Mural)
 
