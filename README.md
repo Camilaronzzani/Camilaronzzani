@@ -2,8 +2,6 @@
 
 Desenvolvo sistemas web com PHP, Laravel e Vue.js. Trabalho com integrações entre sistemas, consultas em SQL e interfaces para acompanhar pedidos, cargas e indicadores de produção.
 
-[Portfólio](https://camilaronzzani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/camila-luiza-ronzzani-da-silva-18b919189/) · [E-mail](mailto:camilasiva2863@gmail.com)
-
 [O que eu construo](#o-que-eu-construo) · [Estatísticas](#estatísticas) · [Cobrinha](#cobrinha) · [Mural](#mural-de-visitas)
 
 ### Trilha do perfil
